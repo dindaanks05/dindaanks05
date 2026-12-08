@@ -58,35 +58,40 @@ I enjoy exploring how data can be transformed into meaningful insights and how t
 
 ---
 
+
 <!-- TECH STACK -->
 
 ## ▰ TECH_STACK
 
-### > Programming Languages
+### > Programming Languages & Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,html&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,mysql&theme=dark" />
 </p>
 
-### > Data Science & Analytics
+### > Data Science & Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,mysql,anaconda&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=vscode,googlecolab,docker&theme=dark" />
 </p>
 
-### > Robotics & Hardware
+### > Robotics & Electronics
 
 <p>
-<img src="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" />
 </p>
-
-### > Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,github,git,googlecolab&theme=dark" />
+  <img src="https://img.shields.io/badge/Tinkercad-1477D1?style=for-the-badge&logo=autodesk&logoColor=white" />
 </p>
 
----
+### > 3D Design & Modeling
+
+<p>
+  <img src="https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white" />
+  <img src="https://img.shields.io/badge/LayOut-SketchUp-444444?style=for-the-badge" />
+</p>
+
 
 <!-- DATA SCIENCE -->
 
